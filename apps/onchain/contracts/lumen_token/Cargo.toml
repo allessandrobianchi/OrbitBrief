@@ -1,0 +1,20 @@
+[package]
+name = "lumen_token"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["lib", "cdylib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true }
+version-interface = { path = "../version-interface" }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+test_utils = { path = "../test_utils" }
+
+[features]
+testutils = ["soroban-sdk/testutils"]
+

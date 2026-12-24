@@ -1,0 +1,27 @@
+{
+  "name": "orbitbrief",
+  "private": true,
+  "scripts": {
+    "lint": "node scripts/lint.mjs",
+    "lint:backend": "npm run lint --prefix apps/backend",
+    "lint:webapp": "npm run lint --prefix apps/webapp",
+    "lint:mobile": "npm run lint --prefix apps/mobile",
+    "install:apps": "npm install --prefix apps/backend && npm install --prefix apps/webapp && npm install --prefix apps/mobile",
+    "test": "npm run test --prefix apps/backend && npm run test --prefix apps/webapp",
+    "dev:backend": "npm run start:dev --prefix apps/backend",
+    "dev:webapp": "npm run dev --prefix apps/webapp"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "turbo": "^2.9.6"
+  },
+  "packageManager": "pnpm@10.26.1+sha512.664074abc367d2c9324fdc18037097ce0a8f126034160f709928e9e9f95d98714347044e5c3164d65bd5da6c59c6be362b107546292a8eecb7999196e5ce58fa",
+  "description": "OrbitBrief delivers short, trusted Stellar briefings instead of endless news feeds. Curators publish daily digests, and readers unlock full briefs with a lightweight Brief pass. No noise, no clickbait, just signal for builders and investors.",
+  "author": "allessandrobianchi",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/allessandrobianchi/OrbitBrief.git"
+  }
+}
